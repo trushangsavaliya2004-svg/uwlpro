@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342530818084",
+    "project_id": "uwlpro-35ae4",
+    "storage_bucket": "uwlpro-35ae4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342530818084:android:c2fc3a53b5b1211eb758b1",
+        "android_client_info": {
+          "package_name": "com.example.uwlpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfTIT7IaWOZ2MGwTMBXq0vrDLDYJaUfdI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
